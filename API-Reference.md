@@ -287,7 +287,7 @@ Starts a group of lightning strikes that occur every game tick
 
 | Parameter |   Type   | Description |
 | --------- | -------- | ----------- |
-| `pointId` | `int array` | an existing point id where the dragon will spawn
+| `pointId` | `int array` | an existing point id where the lightning will strike
 | `spigotStrike`  | `boolean` | whether or not the plugin uses spigot's built-in API to strike lightning. in most cases this can just be set to false to use protocollib, but if that's not working try setting this to true.
 
 #### Trigger
