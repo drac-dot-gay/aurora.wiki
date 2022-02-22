@@ -6,5 +6,6 @@
 <summary>REWRITE (currently in development)</summary>
 
 [Setting up Points and Region](https://github.com/murl-digital/aurora/wiki/Rewrite:-Setting-up-Points-and-Regions)
+
 [Creating your own Region Types](https://github.com/murl-digital/aurora/wiki/Rewrite:-API-Creating-your-own-Region-Types)
 </details>
